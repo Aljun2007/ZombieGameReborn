@@ -17,6 +17,8 @@
   "advancements.zombiegamereborn.epic_void_time_correction.title": "虚空矫时",
   "advancements.zombiegamereborn.epic_zombie_horde.description": "僵尸数 / 玩家 > 120",
   "advancements.zombiegamereborn.epic_zombie_horde.title": "尸潮",
+  "advancements.zombiegamereborn.root.description": "在尸潮中求生的彩蛋与挑战",
+  "advancements.zombiegamereborn.root.title": "僵尸游戏-重生",
   "command.zombiegamereborn.summon.failed_to_create": "§c无法创建僵尸实体",
   "command.zombiegamereborn.summon.invalid_entity": "§c无效的生物ID: %s",
   "command.zombiegamereborn.summon.success_with_count": "§a成功生成 %s 个僵尸类型: %s",

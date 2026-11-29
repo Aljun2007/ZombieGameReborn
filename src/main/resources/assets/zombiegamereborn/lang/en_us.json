@@ -17,6 +17,8 @@
   "advancements.zombiegamereborn.epic_void_time_correction.title": "Void Time Correction",
   "advancements.zombiegamereborn.epic_zombie_horde.description": "ZombieCount / PlayerCount > 120",
   "advancements.zombiegamereborn.epic_zombie_horde.title": "Zombie Horde",
+  "advancements.zombiegamereborn.root.description": "Easter eggs and challenges in the zombie apocalypse",
+  "advancements.zombiegamereborn.root.title": "ZombieGame:Reborn",
   "command.zombiegamereborn.summon.failed_to_create": "§cFailed to create zombie entity",
   "command.zombiegamereborn.summon.invalid_entity": "§cInvalid entity ID: %s",
   "command.zombiegamereborn.summon.success_with_count": "§aSuccessfully spawned %s zombie(s) of type: %s",
