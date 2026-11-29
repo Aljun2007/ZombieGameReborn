@@ -1,7 +1,8 @@
 {
+  "parent": "zombiegamereborn:root",
   "display": {
     "icon": {
-      "item": "minecraft:clock"
+      "id": "minecraft:clock"
     },
     "title": {
       "translate": "advancements.zombiegamereborn.epic_void_time_correction.title"
@@ -17,7 +18,7 @@
     "hidden": false
   },
   "criteria": {
-    "clock_underground": {
+    "clock_in_inventory": {
       "trigger": "minecraft:impossible"
     }
   }

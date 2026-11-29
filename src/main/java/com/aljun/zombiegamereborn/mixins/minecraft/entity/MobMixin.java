@@ -19,7 +19,7 @@ import org.spongepowered.asm.mixin.injection.callback.LocalCapture;
 public class MobMixin {
 
     @Unique
-    private static final String GUARD_CLASS_NAME = "tallestegg.guardvillagers.entities.Guard";
+    private static final String GUARD_CLASS_NAME = "tallestegg.guardvillagers.common.entities.Guard";
 
     @Inject(
             method = "convertTo",

@@ -1,7 +1,8 @@
 {
+  "parent": "zombiegamereborn:root",
   "display": {
     "icon": {
-      "item": "minecraft:diamond_chestplate"
+      "id": "minecraft:diamond_chestplate"
     },
     "title": {
       "translate": "advancements.zombiegamereborn.epic_diamond_protects.title"
