@@ -1,6 +1,6 @@
 ZombieGame:Reborn Changelog
 =============================
-2.1.1 - Hotfix <dev>
+2.1.1 - Hotfix
 - 修复进度材质
 
 2.1.0 - Development version
